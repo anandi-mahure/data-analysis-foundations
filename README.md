@@ -5,8 +5,8 @@
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![Status](https://img.shields.io/badge/Status-Complete-brightgreen)
 
-**Author:** Anandi Mahure | MSc Data Science, University of Bath (Dean's Award 2025)
-**LinkedIn:** [linkedin.com/in/anandirm](https://www.linkedin.com/in/anandirm/)
+**Author:** Anandi Mahure | MSc Data Science, University of Bath (Dean's Award Scholarship)
+**LinkedIn:** [linkedin.com/in/anandi-mahure](https://www.linkedin.com/in/anandi-mahure/)
 **Tools:** Python · Pandas · NumPy · SciPy · Matplotlib · pytest · GitHub Actions
 **Domain:** Retail Customer Analytics · EDA · Statistical Inference · Segmentation
 
@@ -14,7 +14,7 @@
 
 ## Overview
 
-This repository combines **conceptual foundations** with a **production-quality analytics pipeline** applied to a retail customer behaviour dataset (500 customers, 11 features).
+This repository combines **conceptual foundations** with a **tested analytics pipeline** applied to a retail customer behaviour dataset (500 customers, 11 features).
 
 The pipeline demonstrates the full data science workflow: load → clean → describe → detect outliers → test hypotheses → segment → visualise.
 
@@ -93,11 +93,11 @@ Reference Notebooks:
 
 ## Key Findings
 
-- **Spending scores** are normally distributed (mean ~52), with slight right skew — majority of customers score between 30–70
-- **Income and spending score** show weak positive correlation — high earners don't necessarily spend more
-- **London** accounts for 35% of the customer base; spending scores are consistent across all regions
-- **High-churn customers** have significantly lower spending scores (t-test p < 0.001) — clear early warning signal
-- **Low spenders** carry >80% high churn risk; high spenders are predominantly low churn
+- **Spending scores** are roughly symmetric around 52, and 70% of customers score between 30 and 70
+- **Income and spending score** are almost unrelated (correlation 0.05): high earners don't necessarily spend more
+- **London** accounts for 37% of the customer base; spending scores are consistent across all regions
+- **High-churn customers** have significantly lower spending scores (t-test p < 0.001), but only 7 of the 500 customers are high churn, so treat it as a hint
+- **Low spenders** are the most at risk: 8% are high churn, against 0.3% of mid spenders and none of the high spenders
 - **Clothing** drives the highest total customer spend across all categories
 - **IQR method** detects ~2.8% outliers in total spend; Z-score (stricter) identifies ~0.4%
 
